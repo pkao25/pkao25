@@ -1,6 +1,6 @@
 # Hi there!
 
-I am Preston and I am a student at The University of Chicago graduating in 2029. 
+I am Preston, a student at The University of Chicago graduating in 2029. 
 ## About Me: 
 
 - Hometown: San Jose, California
